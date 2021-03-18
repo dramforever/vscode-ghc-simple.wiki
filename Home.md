@@ -1,1 +1,1 @@
-vscode-ghc-simple wiki
+Welcome to the wiki of vscode-ghc-simple. Start by picking a page from the navigation bar.
