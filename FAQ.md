@@ -8,9 +8,9 @@ Please note that projects should be opened so that the top-level configuration f
 
 vscode-ghc-simple tries to watch for changes in crucial configuration files, such as `stack.yaml`, `hie.yaml` or `*.cabal`. It also honors the `dependencies` option in your `hie.yaml`.
 
-If however it does not work and the sessions use stale configuration anyway, or if reasons other than configurations file changing causes stale configuration to be used, you can use the `Restart GHCi sessions` command in the Command Palette to manually restart the GHCi sessions.
+If however it does not work and the sessions use stale configuration anyway, or if reasons other than configurations file changing causes stale configuration to be used, you can use the `Restart GHCi sessions` command in the Command Palette to manually restart the GHCi sessions. See [Commands](https://github.com/dramforever/vscode-ghc-simple/wiki/Commands).
 
-Common symptoms include dependencies not appearing, or extensions specified in `*.cabal` or `package.yaml` not being enabled. If you are affected by this, and the need to restart can be detected from a workspace file change, consider opening an issue.
+Common symptoms that would be solved by this include dependencies not appearing, or extensions specified in `*.cabal` or `package.yaml` not being enabled. If you are affected by this, and the need to restart can be detected from a workspace file change, you can add it to `hie.yaml`, or, if you are using implicit configuration, opening an issue.
 
 # Checking the logs
 
