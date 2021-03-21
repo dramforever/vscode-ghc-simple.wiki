@@ -1,5 +1,13 @@
 These are not really questions. They are just some things to take note of. Well...
 
+# Migrating from `workspaceType`
+
+`ghcSimple.workspaceType` is removed. If you previously relied on the configuration `ghcSimple.workspaceType` to set up your projects, you should consider switching to one of the new schemes.
+
+For a quick fix, you can set `ghcSimple.replCommand` and `ghcSimple.replScope` to appropriate values. For example, set `ghcSimple.replCommand` to `stack repl` or `stack repl $stack_ide_targets` for Stack projects, and set to `cabal repl` for Cabal projects.
+
+See wiki page [Project Configuration](Project-Configuration) for details.
+
 # Open workspace at project root
 
 Please note that projects should be opened so that the top-level configuration file (`stack.yaml`, `cabal.project`, `hie.yaml`, etc.) is at the workspace root. This way the extension can detect the project correctly.
