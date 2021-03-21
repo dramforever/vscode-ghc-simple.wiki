@@ -41,4 +41,4 @@
 
 # Removed configurations
 
-- `ghcSimple.workspaceType`: Removed and has no effect. Please see the wiki page [Project Configuration](Project-Configuration) for how you can configure your project for vscode-ghc-simple v0.2.x.
+- `ghcSimple.workspaceType`: Removed and has no effect. Please see the wiki pages [FAQ (section Migrating from `workspaceType`)](FAQ#migrating-from-workspacetype) and [Project Configuration](Project-Configuration) for how you can configure your project for vscode-ghc-simple v0.2.x.
